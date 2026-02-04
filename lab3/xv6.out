@@ -1,0 +1,15 @@
+
+xv6 kernel is booting
+
+hart 1 starting
+hart 2 starting
+init: starting sh
+$ pingpong 3
+Error: semaphore with ID '0' is already open.
+Error: semaphore with ID 1 is closed.
+p i n g 
+  pError: semaphore with IDo 1 is closed.
+ngp
+iError: semaphore with ID 1 is closed.
+npanic: sched locks
+qemu-system-riscv64: terminating on signal 2
